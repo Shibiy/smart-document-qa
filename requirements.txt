@@ -13,3 +13,7 @@ psycopg2-binary
 python-dotenv
 pandas
 requests
+python-docx
+pytesseract
+pillow
+pypdfium2
