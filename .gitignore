@@ -1,0 +1,8 @@
+.env
+models/
+app.db
+__pycache__/
+venv/
+.streamlit/secrets.toml
+requirements-local.txt
+check_admin.py
